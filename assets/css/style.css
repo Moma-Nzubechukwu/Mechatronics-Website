@@ -1,0 +1,378 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-size: 1rem;
+    color: green;
+}
+@media (max-width:640px) {
+    
+
+header{
+    position: fixed;
+    top: 0;
+    height: 70px;
+    width: 100vw;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr 7fr 2fr;
+    z-index: 200;
+
+
+}.css-hamburger-menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.css-hamburger-btn{
+    border: none;
+    background-color: transparent ;
+    
+    
+}
+.css-web-name{
+    padding: 30px 2px;
+}
+main{
+    height: 200vh;
+    
+}
+.css-web-name{
+    font-size: 10px;
+    font-weight: bold;
+    text-align: left;
+    vertical-align: middle;
+
+    
+}
+.css-website-header-logoandname-section{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 20px;
+}
+.css-notification-icon-and-proflie-icon{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+.css-user-profile-section,
+.css-notification-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    
+}
+.css-user-profile-section svg{
+    height: 24px;
+    width: 24px;
+}
+.css-page-icon >svg{
+    height: 20px;
+    padding: 0;
+    margin: 0;
+    margin-right: 20px;
+    
+}
+.css-main-top{
+    display: flex;
+    background: green;
+    height: 110vh;
+    flex-direction: column;
+}
+.css-main-top-upper-section{
+    flex-grow: 1;
+}
+.css-to-home-page,
+.css-to-main-website{
+    height: 50px;
+    width: 8rem;
+    background: #FFF;
+    border: none;
+    margin: 0 20px;
+    color: green;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.css-main-top-lower-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+}
+.css-notification-header-details-section{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.css-notfication-card{
+    
+    height: 10vh;
+    margin: 10px;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 1px 1px #4A4B50;
+}
+.css-normal-notification-card{
+    border-left: 5px solid green;
+}
+.css-urgent-notification-card{
+    border-left: 5px solid #FF0606;
+    border-right: 5px solid #FF0707;
+    color: #BC2E2E;
+}
+.css-pending-notification-card{
+    border-left: 5px solid #C88228;
+    border-right: 5px solid #C88228;
+    color:#C88228;
+}
+.css-news-header-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    
+}
+.css-expanded-nav-section{
+    
+    height: 0;
+   width: 0;
+   transition: all .5s;
+    
+    background: #000000BA;
+    background-color: white;
+    border-radius: 50%;
+    
+
+    
+}
+.css-nav-container{
+    
+     position: fixed;
+     top: -100vh;
+  left: -90vh;
+  height: 201vh;
+  width: 200vh;
+  pointer-events: none;
+  
+
+}
+.css-nav-content-container{
+
+     position: sticky;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    padding-top: 10vh;
+    padding: 10vh 20px 0 20px;
+}
+.nav-active{
+     
+ width: 100%;
+ height: 100%;
+}
+.css-popup-setion{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: #000000D4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: all .5s;
+    z-index: 300;
+}
+.css-popup-container-active{
+    opacity:1;
+    pointer-events: all;
+}
+.css-popup-container{
+    position: relative;
+    background-color: white;
+    border-radius: 20px;
+    min-width: 300px;
+    min-height: 300px;
+    z-index: 400;
+
+}
+.css-nav-content-section{
+    background-color: green;
+    height: 80%;
+    width: 90%;
+     border-radius: 0 0 500px 0;
+    
+}
+.css-nav-content-card{
+    padding: 20px;
+    height: 70px;
+    color: #fff;
+    
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+
+
+
+
+
+/* pop up */
+.css-cancel-btn-container{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    display: flex;    
+}
+.css-cancel-btn{
+    background-color: transparent;
+    border: none;
+}
+.css-popup-body-login{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    
+}
+.css-user-pasword_lable,
+.css-user-name-input-label{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: 10px 0;
+    
+    
+}
+.css-pasword-inputs,
+.css-user-name-input{
+    margin: 10px;
+    height: 40px;
+    width: 200px;
+    border: 1px solid green;
+    border-radius: 5px;
+    padding: 5px;
+}
+.css-user-name-input:focus,
+.css-pasword-inputs:focus{
+    outline: navy;
+    
+    
+}
+.css-input-title{
+    position: absolute;
+    top: 0;
+    left: 20px;
+    background-color: white;
+    
+}
+.css-login-header{
+    text-align: center;
+    
+}
+.css-ligin-btn{
+    height: 30px;
+    background-color: green;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    width:80px;
+}
+.css-log-in-btn-section{
+    display: flex;align-items: center;
+    justify-content: center;
+}
+.css-profile-details-icon-section{
+    display: flex;
+    height: 200px;
+    
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.css-profile-icon-container{
+    height: 50px;
+    width: 50px;
+    margin: 20px;
+}
+.css-profile-more-option-section{
+    padding: 20px;
+    
+}
+.css-profile-option{
+    
+    
+    padding: 10px;
+    
+}
+.css-tohprofile-page-btn{
+    background-color: green;
+    height: 40px;
+    width: 70px;
+    border: none;
+    color:white;
+    border-radius: 5px;
+    margin: 10px;
+}
+.css-register-or-forgot-password{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+.css-popup-body-message-section{
+    height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.css-poup-notification-section{
+    padding: 20px;
+    overflow-x: scroll;
+    height: 200px;
+    outline: 1px solid white;
+    border-radius: 70px;
+}
+.css-popup-notification-card{
+    height: 70px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.css-popnot-urgent{
+    border: 2px solid green;
+    color: #FF0000;
+}
+.css-notification-title{
+    margin: 10px;
+}
+.css-popnot-normal{
+    border:  1px solid green;
+    color: green;
+}
+.css-popnot-pending{
+border: 1px solid green;
+color: #FF8100;
+}
+}

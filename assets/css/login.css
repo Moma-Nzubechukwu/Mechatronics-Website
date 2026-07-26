@@ -1,0 +1,63 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: green;
+}
+.css-web-logo-section{
+  height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.css-login-form-section{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.css-login-form-title{
+  text-align: center;
+  margin: 20px;
+}
+.css-login-btn-section{
+  text-align: center;
+}
+.css-user-crededetial{
+  height: 40px;
+  width: 300px;
+  border: 1px solid green;
+  border-radius: 5px;
+  padding: 20px;
+  
+}
+.css-user-crededetial:focus{
+  outline: green;
+  
+}
+.css-user-credential-title{
+position: absolute;
+top: -1ch;
+left: 10px;
+background-color: white;
+
+  
+}
+.css-user-credintial-label{
+  position: relative;
+  display: block;
+  margin: 10px;
+  margin: 20px;
+}
+.css-login-btn-section{
+  margin-top: 40px;
+}
+.css-login-btn{
+  
+  background-color: green;
+  color:white;
+  border: none;
+  width: 70px;
+  height: 40px;
+  border-radius: 10px;
+  
+}
